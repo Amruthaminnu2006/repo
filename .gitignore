@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+server/.env
+server/node_modules
+*.local
+dist
+.vscode
+.DS_Store
+package-lock.json
+server/package-lock.json
