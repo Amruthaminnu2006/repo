@@ -344,67 +344,12 @@ parts of the student's learning journey.
 - GitHub
 - VS Code
 
-> Add specific AI providers such as **Groq, Gemini, Amazon
-> Bedrock, etc. only if they are actually used in this repository.**
+>  AI providers : **Groq,
+>
 
 ---
 
-# 📸 Application Screenshots
 
-## 🏠 Dashboard
-
-The dashboard provides an overview of the student's learning
-activity, courses, challenges, streaks, scores, learning paths,
-and recent activity.
-
-![LearnSphere Dashboard](screenshots/dashboard.png)
-
----
-
-## 🧠 ML Explorer
-
-The ML Explorer provides an interactive environment for exploring
-Machine Learning concepts, visualizations, metrics, and code.
-
-![ML Explorer](screenshots/ml-explorer.png)
-
----
-
-## 💻 Code Lab
-
-The Code Lab provides an interactive environment for working
-with ML-related code and learning through implementation.
-
-![Code Lab](screenshots/code-lab.png)
-
----
-
-## 👥 Study Groups
-
-Students can discover and participate in collaborative learning
-communities.
-
-![Study Groups](screenshots/study-groups.png)
-
----
-
-## 🤝 Mentorship
-
-Students can discover mentorship opportunities and connect with
-other learners and mentors.
-
-![Mentorship](screenshots/mentorship.png)
-
----
-
-## 📊 Progress Dashboard
-
-Students can track completed courses, study hours, streaks,
-and recent learning activity.
-
-![Progress](screenshots/progress.png)
-
----
 
 # 🔄 User Journey
 
